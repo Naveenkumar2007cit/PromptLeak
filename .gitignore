@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Model checkpoints & large data files
+models/checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+data/raw/
+data/processed/
+
+# Environment & secrets
+.env
+.env.local
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Databases & logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
